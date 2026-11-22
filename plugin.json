@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "spritecook",
+  "displayName": "SpriteCook",
+  "version": "0.1.0",
+  "description": "Generate game art in Antigravity: pixel art sprites, characters, tilesets, UI kits, and short animations, ready to drop into your game.",
+  "logo": "assets/spritecook-logo.png",
+  "suggestedPrompts": [
+    "Generate a tiny pixel art knight in an idle pose",
+    "Build a top-down grass tileset for my game",
+    "Animate my knight sprite into a short walk loop"
+  ],
+  "author": {
+    "name": "SpriteCook",
+    "email": "support@spritecook.ai",
+    "url": "https://spritecook.ai"
+  },
+  "homepage": "https://spritecook.ai",
+  "repository": "https://github.com/SpriteCook/antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "spritecook",
+    "game-art",
+    "sprites",
+    "pixel-art",
+    "tilesets",
+    "animation",
+    "mcp"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "spritecook": {
+      "serverUrl": "https://mcp.spritecook.ai/mcp/oauth"
+    }
+  }
+}
